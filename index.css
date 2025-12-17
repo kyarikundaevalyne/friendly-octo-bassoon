@@ -1,0 +1,72 @@
+ body {
+            font-family:  Roboto, sans-serif;
+            background-color: #f4f4f4;
+            min-height: 800;
+            border: 2px solid blue;
+            justify-content: center;
+            display: flex-end;
+            
+            
+        }
+
+
+        .box { height: 200;
+             width:  200px;
+
+            background-color: #2E8B57;
+            font-size: 40px;
+            padding: 20px;
+            
+        }
+
+        .h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        .container {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .about-link {
+            font-size: 1.2em;
+            color: #2E8B57;
+            text-decoration: none;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        
+        .about-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #2E8B57;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            position: absolute;
+            bottom: 0;
+            width: 100%;}
+
+
+                
+            
+
+
+        
+
+        
+            
+                
+                   
+                
+            
+
+            
+        
